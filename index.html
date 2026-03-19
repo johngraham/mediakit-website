@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily Habit Tracker</h1>
+      <p class="date" id="today-date"></p>
+    </header>
+
+    <div class="progress-section">
+      <div class="progress-bar-wrap">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <p class="progress-label" id="progress-label">0 / 0 completed</p>
+    </div>
+
+    <div class="add-habit">
+      <input
+        type="text"
+        id="habit-input"
+        placeholder="Add a new habit…"
+        maxlength="80"
+        autocomplete="off"
+      />
+      <button id="add-btn" onclick="addHabit()">Add</button>
+    </div>
+
+    <ul class="habit-list" id="habit-list"></ul>
+
+    <div class="footer-actions">
+      <button class="btn-secondary" onclick="resetDay()">Reset Day</button>
+      <button class="btn-danger" onclick="clearAll()">Clear All Habits</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
